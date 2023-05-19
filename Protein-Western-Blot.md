@@ -18,6 +18,11 @@
 
 === III. SDS-聚丙烯酰胺凝胶电泳（SDS-PAGE）
 ![image](https://github.com/zhengxj1/Protocol/assets/112491442/904ca250-9885-4995-a352-87bc7055696e)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/293d5b6f-f538-4e43-9f83-8505d01c73af)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/d10df6da-6955-468a-968d-5bc1b535b8a6)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/938ff6fd-0e4f-4227-8a20-9b663063d5e9)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/28901247-e3af-4f60-8bef-0cc828ca39ab)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/6fad10f2-8e6b-4ef4-b02e-e2d0115f7045)
 
 
 1. 洗板，挑选底边平整的玻璃板于流水中冲洗，取出表面污垢，去离子水冲洗2遍后晾干备用。
