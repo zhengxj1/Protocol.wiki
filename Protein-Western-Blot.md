@@ -17,23 +17,9 @@
 7. 向蛋白样本中加入1/3量的4×上样缓冲液，99℃变性10min，置于冰上，进行后续实验或将样本分装后-80℃冰箱储存备用。
 
 === III. SDS-聚丙烯酰胺凝胶电泳（SDS-PAGE）
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/a26349bf-1b85-41f5-88c3-b4048b229e51)
-![im
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/3322d824-ea7b-4568-b7b7-b5065dcf5191)
-age](https://github.com/zhengxj1/Protocol/assets/112491442/16381de9-d0d7-4442-99fe-89760f758b1d)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/b6990a85-9d6f-49ac-b3b4-1454976669a7)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/34a61782-bd31-4273-9846-d40a9302e3b5)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/2d1003af-af95-42b5-8718-a0c51bbddf8f)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/2da199c1-a019-43a4-833e-71c548532923)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/a4a0a4ab-df3b-42e1-982e-e8a9dab74b60)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/5dd28aab-21e2-45f0-a512-1bb28c0978fe)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/8109bd60-964b-4e04-83cc-54a55a1c06a7)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/5c6b0c15-7c92-4c7e-81d6-140c1a14f5eb)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/de29e909-4b70-42b7-b5df-a93053b51bb1)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/8c66bb81-a4a4-400a-8f2e-710b4fa3e67a)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/4543e965-95ee-4ccd-8a74-3164147dd8f5)
-![image](https://github.com/zhengxj1/Protocol/assets/112491442/8c33cfb7-5319-448f-befa-44695486b1b3)
-![Uploading image.png…]()
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/904ca250-9885-4995-a352-87bc7055696e)
+
+
 1. 洗板，挑选底边平整的玻璃板于流水中冲洗，取出表面污垢，去离子水冲洗2遍后晾干备用。
 2. 按照前述步骤分别配制分离胶和浓缩胶，待其凝固完全后备用。
 3. 将制备好的凝胶玻璃板取下，固定在电泳架上，置于电泳槽内，加入配好的1×电泳缓冲液，静置以观察是否有漏液。
