@@ -83,3 +83,19 @@ Tip 10：
 Tip 11：
 使用两张膜判断蛋白是否会转穿
 薄胶或低浓度胶转印过程中蛋白容易转穿，特别是针对小分子量蛋白。可以转印时叠放两张转印膜，然后对第二张膜进行总蛋白染色（丽春红或 Stain-Free 免染）的方法来判断是否已经转穿。
+
+=== 问题总结
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/ba03fe4d-6c18-4fc9-89a1-f049913bb25b)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/5cb72e85-7610-492a-b93b-cd91ced16171)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/b015848b-b0a3-4353-ad5b-eb2c7fcc9f5f)
+![image](https://github.com/zhengxj1/Protocol/assets/112491442/0bc097c5-ff28-4e21-af51-25425c55ec88)
+
+
+
+
+
+
+
+
+
+
